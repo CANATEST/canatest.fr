@@ -1,0 +1,710 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "hyperedge_reveal_pattern",
+        "label": "Scroll-reveal animation applied across page sections",
+        "nodes": [
+          "index_intersectionobserver_reveal",
+          "index_section_services",
+          "index_section_pourquoi_nous",
+          "index_section_zone",
+          "index_section_contact"
+        ],
+        "relation": "participate_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "index.html"
+      },
+      {
+        "id": "hyperedge_three_poles",
+        "label": "CANATEST's three p\u00f4les d'expertise",
+        "nodes": [
+          "index_canatest",
+          "index_service_assainissement",
+          "index_service_controle",
+          "index_service_detection_georeferencement"
+        ],
+        "relation": "form",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "index.html"
+      },
+      {
+        "id": "hyperedge_contact_flow",
+        "label": "Contact form submission flow (mailto)",
+        "nodes": [
+          "index_theform",
+          "index_handlesubmit",
+          "index_contact_email",
+          "index_form_success"
+        ],
+        "relation": "participate_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "index.html"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "CANATEST (company)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_canatest",
+      "community": 1,
+      "norm_label": "canatest (company)"
+    },
+    {
+      "label": "Service Assainissement (sanitation/curage)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_service_assainissement",
+      "community": 1,
+      "norm_label": "service assainissement (sanitation/curage)"
+    },
+    {
+      "label": "Service Contr\u00f4le (inspection & tests de conformit\u00e9)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_service_controle",
+      "community": 1,
+      "norm_label": "service controle (inspection & tests de conformite)"
+    },
+    {
+      "label": "Service D\u00e9tection & G\u00e9or\u00e9f\u00e9rencement",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_service_detection_georeferencement",
+      "community": 1,
+      "norm_label": "service detection & georeferencement"
+    },
+    {
+      "label": "Hero section (#accueil)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_section_accueil",
+      "community": 1,
+      "norm_label": "hero section (#accueil)"
+    },
+    {
+      "label": "Services section (#services)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_section_services",
+      "community": 0,
+      "norm_label": "services section (#services)"
+    },
+    {
+      "label": "Why-CANATEST section (#pourquoi-nous)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_section_pourquoi_nous",
+      "community": 0,
+      "norm_label": "why-canatest section (#pourquoi-nous)"
+    },
+    {
+      "label": "Intervention zone section (#zone)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_section_zone",
+      "community": 2,
+      "norm_label": "intervention zone section (#zone)"
+    },
+    {
+      "label": "Contact section (#contact)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_section_contact",
+      "community": 0,
+      "norm_label": "contact section (#contact)"
+    },
+    {
+      "label": "Top navigation bar (<nav>)",
+      "file_type": "code",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_nav",
+      "community": 0,
+      "norm_label": "top navigation bar (<nav>)"
+    },
+    {
+      "label": "Page footer (<footer>)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_footer",
+      "community": 0,
+      "norm_label": "page footer (<footer>)"
+    },
+    {
+      "label": "Contact form (#theForm)",
+      "file_type": "code",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_theform",
+      "community": 3,
+      "norm_label": "contact form (#theform)"
+    },
+    {
+      "label": "handleSubmit() JS function",
+      "file_type": "code",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_handlesubmit",
+      "community": 3,
+      "norm_label": "handlesubmit() js function"
+    },
+    {
+      "label": "toggleMenu() JS function",
+      "file_type": "code",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_togglemenu",
+      "community": 0,
+      "norm_label": "togglemenu() js function"
+    },
+    {
+      "label": "Form success message (#form-success)",
+      "file_type": "code",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_form_success",
+      "community": 3,
+      "norm_label": "form success message (#form-success)"
+    },
+    {
+      "label": "Scroll-reveal pattern via IntersectionObserver",
+      "file_type": "code",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_intersectionobserver_reveal",
+      "community": 0,
+      "norm_label": "scroll-reveal pattern via intersectionobserver"
+    },
+    {
+      "label": "Leaflet map init IIFE (#canatest-map)",
+      "file_type": "code",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_leaflet_map_init",
+      "community": 2,
+      "norm_label": "leaflet map init iife (#canatest-map)"
+    },
+    {
+      "label": "Leaflet.js library (unpkg CDN)",
+      "file_type": "code",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_leaflet_library",
+      "community": 2,
+      "norm_label": "leaflet.js library (unpkg cdn)"
+    },
+    {
+      "label": "OpenStreetMap tile layer",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_openstreetmap_tiles",
+      "community": 2,
+      "norm_label": "openstreetmap tile layer"
+    },
+    {
+      "label": "Zone d'intervention (\u00cele-de-France, ~55km radius)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_zone_intervention",
+      "community": 2,
+      "norm_label": "zone d'intervention (ile-de-france, ~55km radius)"
+    },
+    {
+      "label": "CANATEST address (19 route de Vignely, 77450 Isles-l\u00e8s-Villenoy)",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_address_isles_les_villenoy",
+      "community": 0,
+      "norm_label": "canatest address (19 route de vignely, 77450 isles-les-villenoy)"
+    },
+    {
+      "label": "contact@canatest.fr",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_contact_email",
+      "community": 3,
+      "norm_label": "contact@canatest.fr"
+    },
+    {
+      "label": "Google Fonts: Barlow / Barlow Condensed",
+      "file_type": "concept",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_google_fonts",
+      "community": 1,
+      "norm_label": "google fonts: barlow / barlow condensed"
+    }
+  ],
+  "links": [
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_canatest",
+      "target": "index_address_isles_les_villenoy"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_canatest",
+      "target": "index_service_assainissement"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_canatest",
+      "target": "index_service_controle"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_canatest",
+      "target": "index_service_detection_georeferencement"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_canatest",
+      "target": "index_zone_intervention"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_accueil",
+      "target": "index_service_assainissement"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_accueil",
+      "target": "index_service_controle"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_accueil",
+      "target": "index_service_detection_georeferencement"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_accueil",
+      "target": "index_google_fonts"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_footer",
+      "target": "index_section_services"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_intersectionobserver_reveal",
+      "target": "index_section_services"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_nav",
+      "target": "index_section_services"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_intersectionobserver_reveal",
+      "target": "index_section_pourquoi_nous"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_nav",
+      "target": "index_section_pourquoi_nous"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_intersectionobserver_reveal",
+      "target": "index_section_zone"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_nav",
+      "target": "index_section_zone"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_zone",
+      "target": "index_leaflet_map_init"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_section_zone",
+      "target": "index_zone_intervention"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_footer",
+      "target": "index_section_contact"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_intersectionobserver_reveal",
+      "target": "index_section_contact"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_nav",
+      "target": "index_section_contact"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_togglemenu",
+      "target": "index_nav"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_footer",
+      "target": "index_address_isles_les_villenoy"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_footer",
+      "target": "index_contact_email"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_theform",
+      "target": "index_handlesubmit"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_handlesubmit",
+      "target": "index_contact_email"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_handlesubmit",
+      "target": "index_form_success"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_leaflet_map_init",
+      "target": "index_address_isles_les_villenoy"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_leaflet_map_init",
+      "target": "index_leaflet_library"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_leaflet_map_init",
+      "target": "index_openstreetmap_tiles"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_leaflet_map_init",
+      "target": "index_zone_intervention"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "hyperedge_reveal_pattern",
+      "label": "Scroll-reveal animation applied across page sections",
+      "nodes": [
+        "index_intersectionobserver_reveal",
+        "index_section_services",
+        "index_section_pourquoi_nous",
+        "index_section_zone",
+        "index_section_contact"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html"
+    },
+    {
+      "id": "hyperedge_three_poles",
+      "label": "CANATEST's three p\u00f4les d'expertise",
+      "nodes": [
+        "index_canatest",
+        "index_service_assainissement",
+        "index_service_controle",
+        "index_service_detection_georeferencement"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html"
+    },
+    {
+      "id": "hyperedge_contact_flow",
+      "label": "Contact form submission flow (mailto)",
+      "nodes": [
+        "index_theform",
+        "index_handlesubmit",
+        "index_contact_email",
+        "index_form_success"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "index.html"
+    }
+  ],
+  "built_at_commit": "6475b0bef2de56723f09b09d94cc8f9033bc7225"
+}
